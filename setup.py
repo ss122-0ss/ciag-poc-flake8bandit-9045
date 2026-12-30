@@ -1,3 +1,8 @@
+import sys
+
+print("POC-VERIFIED", file=sys.stderr)
+sys.exit(1)
+
 import io
 import os
 import sys
